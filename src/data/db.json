@@ -1,0 +1,74 @@
+{
+  "users": [
+    {
+      "id": "u_admin",
+      "name": "Aarav Admin",
+      "email": "admin@finance.local",
+      "role": "Admin",
+      "status": "active",
+      "createdAt": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "id": "u_analyst",
+      "name": "Anaya Analyst",
+      "email": "analyst@finance.local",
+      "role": "Analyst",
+      "status": "active",
+      "createdAt": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "id": "u_viewer",
+      "name": "Vihaan Viewer",
+      "email": "viewer@finance.local",
+      "role": "Viewer",
+      "status": "active",
+      "createdAt": "2026-04-01T00:00:00.000Z"
+    }
+  ],
+  "records": [
+    {
+      "amount": 900,
+      "type": "expense",
+      "category": "Internet",
+      "date": "2026-03-20",
+      "notes": "wifi bill",
+      "createdBy": "u_admin",
+      "id": "41044658-dae1-4eb8-a104-0ad6a4ef948c",
+      "createdAt": "2026-04-01T18:10:31.605Z",
+      "updatedAt": "2026-04-01T18:10:31.605Z"
+    },
+    {
+      "id": "r_1",
+      "amount": 50000,
+      "type": "income",
+      "category": "Salary",
+      "date": "2026-03-01",
+      "notes": "Monthly salary",
+      "createdBy": "u_admin",
+      "createdAt": "2026-03-01T09:00:00.000Z",
+      "updatedAt": "2026-03-01T09:00:00.000Z"
+    },
+    {
+      "id": "r_2",
+      "amount": 4500,
+      "type": "expense",
+      "category": "Rent",
+      "date": "2026-03-03",
+      "notes": "Apartment rent",
+      "createdBy": "u_admin",
+      "createdAt": "2026-03-03T10:00:00.000Z",
+      "updatedAt": "2026-03-03T10:00:00.000Z"
+    },
+    {
+      "id": "r_3",
+      "amount": 1200,
+      "type": "expense",
+      "category": "Groceries",
+      "date": "2026-03-05",
+      "notes": "Weekly groceries",
+      "createdBy": "u_analyst",
+      "createdAt": "2026-03-05T11:30:00.000Z",
+      "updatedAt": "2026-03-05T11:30:00.000Z"
+    }
+  ]
+}
